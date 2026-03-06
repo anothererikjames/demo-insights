@@ -1,0 +1,9 @@
+{
+  "info": {
+    "_postman_id": "003071fc-9ce4-442a-9774-4efd41e18656",
+    "name": "local-path-storage/local-path-provisioner",
+    "description": "This collection was auto-generated via the API Catalog Onboarding process.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": []
+}
