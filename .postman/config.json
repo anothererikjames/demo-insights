@@ -1,0 +1,17 @@
+{
+  "workspace": {
+    "id": "f050cbf5-8c39-404b-9959-491f3b141512"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/local-path-storage-local-path-provisioner_52238111-003071fc-9ce4-442a-9774-4efd41e18656.postman_collection.json",
+      "../postman/collections/local-path-storage-local-path-provisioner_52238111-e433e0e6-67ee-4bf7-8eeb-a2f69fa5575b.postman_collection.json"
+    ],
+    "environments": [
+      "../postman/environments/demo-insights_52238111-eb249b2f-e1e3-4ee5-b234-761115d96ddb.postman_environment.json"
+    ],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
